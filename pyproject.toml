@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eapytools"
+version = "1.1"
+description = "All the funky tools used by Étienne"
+readme = "README.md"
+requires-python = ">=3.8"
+
+authors = [
+  { name = "Etienne Artigau", email = "etienne.artigau@umontreal.ca" }]
+
+license = { text = "MIT License" }
+
+dependencies = [
+  "numpy",
+  "astropy",
+  "wget",
+  "rapidfuzz"
+]
+
+[project.urls]
+Homepage = "https://github.com/eartigau/eapytools"
+
+[project.scripts]
+coauthors2tex = "coauthors_to_tex.general:main"
+coauthorsxmatch = "coauthors_to_tex.xmatch_authors:main"
+
+
+[tool.setuptools]
+packages = ["coauthors_to_tex"]
+zip-safe = false
